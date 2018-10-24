@@ -9,15 +9,12 @@ Es sind echte Anzeigen von Euch selbst an das Ordnungsamt, also wirklich sorgsam
 1. Aufruf der ([Startseite](https://api.wegeheld.org/upload.html))
 
     ![Start](https://github.com/flaschenpost/wegeheld_webfrontend/blob/master/doc/start.png)
-
 2. Initial einmalig: Eintragen der E-Mail-Adresse, des Nicknames, und des AuthKeys (werden lokal im Browser gespeichert, dafür braucht die Web-App die Berechtigung)
 
     ![Initial](https://github.com/flaschenpost/wegeheld_webfrontend/blob/master/doc/Initial.png)
-
 3. Foto hochladen oder reindroppen
 
     ![Auswahl](https://github.com/flaschenpost/wegeheld_webfrontend/blob/master/doc/AuswahlFoto.png)
-
 4. **Vergehen**, Marke, Farbe und Kennzeichen eingeben
 
     ![Abtippen](https://github.com/flaschenpost/wegeheld_webfrontend/blob/master/doc/Abtippen.png)
@@ -27,7 +24,6 @@ Es sind echte Anzeigen von Euch selbst an das Ordnungsamt, also wirklich sorgsam
     ![Abtippen2](https://github.com/flaschenpost/wegeheld_webfrontend/blob/master/doc/Abtippen2.png)
 
    **Weiter mit Enter**, dabei muss die Maus im Bild sein. "r" entfernt die eigenen Schwärzungen (Reset).
-
 5. Ort abgleichen
     ![Ort Abgleichen](https://github.com/flaschenpost/wegeheld_webfrontend/blob/master/doc/Locate.png)
 
